@@ -1,0 +1,1 @@
+Terminal chess for everyone. Just for fun and training programing skills
